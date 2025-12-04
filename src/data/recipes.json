@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "paneer-bhurji",
+    "title": "Paneer Bhurji",
+    "time": "25 min",
+    "ingredients": [
+      {
+        "q": "Paneer",
+        "qty": 1
+      },
+      {
+        "q": "Onion",
+        "qty": 1
+      },
+      {
+        "q": "Tomato",
+        "qty": 2
+      },
+      {
+        "q": "Turmeric Powder",
+        "qty": 1
+      },
+      {
+        "q": "Red Chilli Powder",
+        "qty": 1
+      },
+      {
+        "q": "Sunflower Oil",
+        "qty": 1
+      },
+      {
+        "q": "Salt",
+        "qty": 1
+      }
+    ],
+    "steps": [
+      "Heat oil, saut\u00e9 onions.",
+      "Add tomatoes till soft.",
+      "Add spices, crumble paneer and toss.",
+      "Garnish with coriander."
+    ]
+  },
+  {
+    "slug": "dal-tadka",
+    "title": "Dal Tadka",
+    "time": "30 min",
+    "ingredients": [
+      {
+        "q": "Toor Dal",
+        "qty": 1
+      },
+      {
+        "q": "Ghee",
+        "qty": 1
+      },
+      {
+        "q": "Cumin Seeds",
+        "qty": 1
+      },
+      {
+        "q": "Onion",
+        "qty": 1
+      },
+      {
+        "q": "Tomato",
+        "qty": 1
+      },
+      {
+        "q": "Turmeric Powder",
+        "qty": 1
+      },
+      {
+        "q": "Red Chilli Powder",
+        "qty": 1
+      },
+      {
+        "q": "Garlic",
+        "qty": 1
+      }
+    ],
+    "steps": [
+      "Cook dal with turmeric & salt.",
+      "Temper ghee with cumin, garlic, chilli.",
+      "Mix tadka into dal; simmer."
+    ]
+  },
+  {
+    "slug": "veg-poha",
+    "title": "Veg Poha",
+    "time": "15 min",
+    "ingredients": [
+      {
+        "q": "Onion",
+        "qty": 1
+      },
+      {
+        "q": "Potato",
+        "qty": 1
+      },
+      {
+        "q": "Green Chilli",
+        "qty": 1
+      },
+      {
+        "q": "Turmeric Powder",
+        "qty": 1
+      },
+      {
+        "q": "Coriander",
+        "qty": 1
+      }
+    ],
+    "steps": [
+      "Rinse poha and drain.",
+      "Saut\u00e9 onion & potato; add spices.",
+      "Fold in poha and finish."
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "code": "LEAF5",
+    "label": "5% off on \u20b9299+",
+    "type": "percent",
+    "value": 5,
+    "min": 299
+  },
+  {
+    "code": "FRESH10",
+    "label": "10% off on \u20b9799+",
+    "type": "percent",
+    "value": 10,
+    "min": 799
+  },
+  {
+    "code": "SAVE150",
+    "label": "\u20b9150 off on \u20b91499+",
+    "type": "flat",
+    "value": 150,
+    "min": 1499
+  },
+  {
+    "code": "BIG15",
+    "label": "15% off on \u20b91999+",
+    "type": "percent",
+    "value": 15,
+    "min": 1999
+  },
+  {
+    "code": "FULLSTACK",
+    "label": "Course perk: 10% off (no min)",
+    "type": "percent",
+    "value": 10,
+    "min": 0
+  }
+]

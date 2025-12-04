@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "name": "Fresh Organic Tomatoes",
+    "price": 240,
+    "originalPrice": 320,
+    "category": "Vegetables",
+    "description": "Fresh Organic Tomatoes - premium quality and ideal for daily cooking.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 25,
+    "images": [
+      "https://img1.exportersindia.com/product_images/bc-full/2019/11/6785060/fresh-organic-tomato-1574920028-5176251.jpeg"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Organic Bananas",
+    "price": 120,
+    "originalPrice": 120,
+    "category": "Fruits",
+    "description": "Organic Bananas - naturally sweet and rich in nutrients.",
+    "stock": 100,
+    "badge": "Best Seller",
+    "discount": 0,
+    "images": [
+      "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Apples",
+    "price": 199,
+    "originalPrice": 238,
+    "category": "Fruits",
+    "description": "Premium Apples - crispy, juicy, and handpicked for freshness.",
+    "stock": 100,
+    "badge": "Fresh",
+    "discount": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=400"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Carrots (1 kg)",
+    "price": 60,
+    "originalPrice": 75,
+    "category": "Vegetables",
+    "description": "Fresh farm carrots loaded with vitamins.",
+    "stock": 100,
+    "badge": "Fresh",
+    "discount": 20,
+    "images": [
+      "https://www.jiomart.com/images/product/original/590000186/carrot-orange-500-g-product-images-o590000186-p590000186-0-202409171905.jpg?im=Resize=(1000,1000)"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Red Onions (1 kg)",
+    "price": 30,
+    "originalPrice": 36,
+    "category": "Vegetables",
+    "description": "Locally sourced red onions with strong flavor and aroma.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://cdn.shopify.com/s/files/1/1375/4957/files/blog_img_6.jpg?v=1573206246"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Broccoli (500g)",
+    "price": 90,
+    "originalPrice": 108,
+    "category": "Vegetables",
+    "description": "Fresh Broccoli, rich in vitamins and antioxidants.",
+    "stock": 100,
+    "badge": "Fresh",
+    "discount": 20,
+    "images": [
+      "https://www.allrecipes.com/thmb/zubQvhsfRJO8K5SnyqimqyKrG1k=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/8760150-How-to-Steam-Broccoli-ddmfs-7559-4x3-beauty-b270504788b64c51996dfcf3d61fcab9.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Cauliflower (1 pc)",
+    "price": 55,
+    "originalPrice": 55,
+    "category": "Vegetables",
+    "description": "Handpicked cauliflower perfect for curries and fries.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.neoflam.com.au/cdn/shop/articles/cauliflower_image_a7647855-dc53-427b-9c64-4a6f23762733.jpg?v=1744344281"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Mangoes (1 kg)",
+    "price": 150,
+    "originalPrice": 188,
+    "category": "Fruits",
+    "description": "Sweet ripe mangoes with rich flavor.",
+    "stock": 100,
+    "badge": "Seasonal",
+    "discount": 20,
+    "images": [
+      "https://www.fortheloveofnature.in/cdn/shop/products/Mangiferaindica-Priyur_Mango_1.jpg?v=1640246617"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Fresh Cucumbers (1 kg)",
+    "price": 50,
+    "originalPrice": 50,
+    "category": "Vegetables",
+    "description": "Farm-fresh cucumbers for salads and detox drinks.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://foodal.com/wp-content/uploads/2015/07/Fresh-Cucumber-Lots-of-Possibilities-and-low-In-Calories.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Grapes (1 kg)",
+    "price": 180,
+    "originalPrice": 216,
+    "category": "Fruits",
+    "description": "Juicy seedless grapes full of natural sweetness.",
+    "stock": 100,
+    "badge": "Fresh",
+    "discount": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=400"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Strawberries (500g)",
+    "price": 160,
+    "originalPrice": 192,
+    "category": "Fruits",
+    "description": "Fresh Strawberries packed with sweet flavor.",
+    "stock": 100,
+    "badge": "Premium",
+    "discount": 20,
+    "images": [
+      "https://groffer.in/wp-content/uploads/2025/02/strw.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Pineapple (1 pc)",
+    "price": 70,
+    "originalPrice": 70,
+    "category": "Fruits",
+    "description": "Ripe pineapple perfect for juices and desserts.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://royalsplant.com/wp-content/uploads/2023/12/71Ozj99xTBL.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Milk - 1L",
+    "price": 55,
+    "originalPrice": 69,
+    "category": "Dairy",
+    "description": "Pure cow milk, rich in protein and calcium.",
+    "stock": 100,
+    "badge": "Best Seller",
+    "discount": 20,
+    "images": [
+      "https://nutritionsource.hsph.harvard.edu/wp-content/uploads/2024/11/AdobeStock_354060824-1024x683.jpeg"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Curd - 500g",
+    "price": 35,
+    "originalPrice": 35,
+    "category": "Dairy",
+    "description": "Fresh curd made from high-quality milk.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://vanitascorner.com/wp-content/uploads/2019/06/Making-curd.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Brown Bread",
+    "price": 40,
+    "originalPrice": 50,
+    "category": "Bakery",
+    "description": "Soft whole grain brown bread perfect for breakfast.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.buildingfeasts.com/wp-content/uploads/2024/02/BALLMYMALOEBREADCOVER1.jpeg"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Multigrain Atta - 5kg",
+    "price": 220,
+    "originalPrice": 264,
+    "category": "Groceries",
+    "description": "Healthy multigrain flour packed with nutrients.",
+    "stock": 100,
+    "badge": "Healthy",
+    "discount": 20,
+    "images": [
+      "https://realvedic.com/cdn/shop/products/WhatsAppImage2021-12-21at09.29.17_1445x.jpg?v=1671098302"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Basmati Rice - 5kg",
+    "price": 350,
+    "originalPrice": 350,
+    "category": "Groceries",
+    "description": "Long-grain aromatic basmati rice for daily meals.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.indianhealthyrecipes.com/wp-content/uploads/2023/07/basmati-rice-recipe.jpg"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Sugar - 1kg",
+    "price": 43,
+    "originalPrice": 54,
+    "category": "Groceries",
+    "description": "Refined sugar for everyday usage.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "data:image/jpeg;base64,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"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Salt - 1kg",
+    "price": 18,
+    "originalPrice": 18,
+    "category": "Groceries",
+    "description": "Iodized salt for healthy cooking.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "data:image/jpeg;base64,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"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Cold Drink - 1.25L",
+    "price": 65,
+    "originalPrice": 81,
+    "category": "Beverages",
+    "description": "Refreshing carbonated drink perfect for parties.",
+    "stock": 100,
+    "badge": "Popular",
+    "discount": 20,
+    "images": [
+      "https://aarkayvaishnodhaba.com/wp-content/uploads/2022/04/cans.webp"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Black Coffee (200g)",
+    "price": 140,
+    "originalPrice": 175,
+    "category": "Beverages",
+    "description": "Premium roasted black coffee powder with rich aroma.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.kauveryhospitalsbangalore.com/assets/uploads/blog/mobcup_68526509d42eb.jpg"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Green Tea (100 Bags)",
+    "price": 180,
+    "originalPrice": 180,
+    "category": "Beverages",
+    "description": "Healthy green tea bags for balanced lifestyle.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.nfcr.org/wp-content/webp-express/webp-images/uploads/2019/08/Does-Green-Tea-Reduce-the-Risk-of-Cancer_.jpg.webp"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Packet Noodles (6 Pack)",
+    "price": 60,
+    "originalPrice": 75,
+    "category": "Groceries",
+    "description": "Instant noodles pack for quick tasty meals.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/71HVrT0xMhS._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Corn Flakes (500g)",
+    "price": 110,
+    "originalPrice": 110,
+    "category": "Groceries",
+    "description": "Crispy corn flakes perfect breakfast option.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://i.guim.co.uk/img/media/a09212dd0b02ca1748a3c98af8dbc500c6ad3215/0_217_6569_3944/master/6569.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=b8044da4cfd9da0f2eec0f51c6c99278"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Choco Cookies (200g)",
+    "price": 45,
+    "originalPrice": 56,
+    "category": "Bakery",
+    "description": "Chocolate cookies baked fresh and crunchy.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://images.aws.nestle.recipes/resized/5b069c3ed2feea79377014f6766fcd49_Original_NTH_Chocolate_Chip_Cookie_1080_850.jpg"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Peanut Butter (400g)",
+    "price": 150,
+    "originalPrice": 188,
+    "category": "Groceries",
+    "description": "Smooth peanut butter rich in protein.",
+    "stock": 100,
+    "badge": "Premium",
+    "discount": 20,
+    "images": [
+      "https://www.pastrywishes.com/wp-content/uploads/2021/12/peanutbutterfeatured.jpg"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Tomato Ketchup (1kg)",
+    "price": 90,
+    "originalPrice": 90,
+    "category": "Groceries",
+    "description": "Thick tomato ketchup with natural flavors.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.greendna.in/cdn/shop/products/Tomato-Sauce_1000x.jpg?v=1587722574"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Nutella (350g)",
+    "price": 330,
+    "originalPrice": 413,
+    "category": "Bakery",
+    "description": "Hazelnut cocoa spread, perfect with bread and desserts.",
+    "stock": 100,
+    "badge": "Premium",
+    "discount": 20,
+    "images": [
+      "https://dayli.in/cdn/shop/files/nutella-chocolate-hazelnut-cocoa-spread-500x500.webp?v=1755888540"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Butter - 500g",
+    "price": 220,
+    "originalPrice": 220,
+    "category": "Dairy",
+    "description": "Fresh creamy butter for cooking and baking.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://cdn.britannica.com/27/122027-050-EAA86783/Butter.jpg"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Toor Dal - 1kg",
+    "price": 95,
+    "originalPrice": 119,
+    "category": "Groceries",
+    "description": "Premium toor dal rich in protein.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7tYTLWe8dEQrQmixqgojLUtd_oVjOlxycbw&s"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Chana Dal - 1kg",
+    "price": 75,
+    "originalPrice": 75,
+    "category": "Groceries",
+    "description": "Fresh and clean chana dal suitable for daily cooking.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://twobrothersindiashop.com/cdn/shop/articles/chana-dal-benefits.png?v=1694585472&width=1024"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Moong Dal - 1kg",
+    "price": 95,
+    "originalPrice": 119,
+    "category": "Groceries",
+    "description": "Nutritious moong dal easy to digest.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://vibrantliving.in/cdn/shop/files/MoongDalSplitSkinless.jpg?v=1731059585&width=2048"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Detergent Powder (1kg)",
+    "price": 60,
+    "originalPrice": 75,
+    "category": "Household",
+    "description": "Powerful cleaning detergent for fresh clothes.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/61YIfgu3ylL._AC_UF1000,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Handwash Liquid (750ml)",
+    "price": 80,
+    "originalPrice": 80,
+    "category": "Household",
+    "description": "Germ protection handwash with refreshing fragrance.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://workstuff.co.in/wp-content/uploads/2021/12/Workstuff_Housekeeping_AirFreshnersSensors_Dettol-Hand-Wash-Liquid-Green-200-ml-1_600x600.webp"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Dishwash Gel (500ml)",
+    "price": 60,
+    "originalPrice": 75,
+    "category": "Household",
+    "description": "Tough grease removal with lemon freshness.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=1080/da/cms-assets/cms/product/2d933088-48fe-437f-ba93-90d8ea61096b.png"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Toilet Cleaner (1L)",
+    "price": 85,
+    "originalPrice": 85,
+    "category": "Household",
+    "description": "Strong disinfectant toilet cleaner for hygiene.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/71CeVuD+yIL.jpg"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Garbage Bags (20 pcs)",
+    "price": 50,
+    "originalPrice": 63,
+    "category": "Household",
+    "description": "Durable garbage bags suitable for home & kitchen.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://images-cdn.ubuy.co.in/6360a59f6736a562e84bf436-65-gallon-trash-bags-25-pack-extra-large.jpg"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Toothpaste (150g)",
+    "price": 55,
+    "originalPrice": 69,
+    "category": "Personal Care",
+    "description": "Protects teeth with strong cavity defense.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.quickpantry.in/cdn/shop/files/Colgate_Strong_Teeth_Toothpaste_300_g_Quick_Pantry.jpg?v=1731146068&width=1214"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Shampoo (1L)",
+    "price": 240,
+    "originalPrice": 240,
+    "category": "Personal Care",
+    "description": "Smooth and shiny hair with herbal formula.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://images-static.nykaa.com/media/catalog/product/c/d/cdb763cHEADS00000017.jpg?tr=w-500"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Bathing Soap (Pack of 4)",
+    "price": 85,
+    "originalPrice": 106,
+    "category": "Personal Care",
+    "description": "Moisturizing bathing soap with natural fragrance.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://images-static.nykaa.com/media/catalog/product/c/2/c2012a98901030764172_1.jpg"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Face Wash (150ml)",
+    "price": 120,
+    "originalPrice": 150,
+    "category": "Personal Care",
+    "description": "Gentle face wash for clean and refreshed skin.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/him/him50047/y/29.jpg"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Hair Oil (200ml)",
+    "price": 95,
+    "originalPrice": 95,
+    "category": "Personal Care",
+    "description": "Natural hair oil to strengthen and nourish scalp.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.daburshop.com/cdn/shop/files/3_cebfacae-95e4-4440-bbdc-f6a9b22b72cc_600x600.png?v=1729670255"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Almonds (500g)",
+    "price": 340,
+    "originalPrice": 425,
+    "category": "Dry Fruits",
+    "description": "Premium quality almonds rich in nutrients.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSi-00OW514UxMK9qq2Pdhz7IcFxXBwH8lRQ&s"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Cashew Nuts (500g)",
+    "price": 420,
+    "originalPrice": 525,
+    "category": "Dry Fruits",
+    "description": "Fresh cashews perfect for snacks and cooking.",
+    "stock": 100,
+    "badge": "Premium",
+    "discount": 20,
+    "images": [
+      "https://thottamfarmfresh.com/wp-content/uploads/2021/08/Cashew-Nuts.webp"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Raisins (500g)",
+    "price": 160,
+    "originalPrice": 160,
+    "category": "Dry Fruits",
+    "description": "Sweet raisins ideal for desserts and snacks.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://img.freepik.com/free-photo/golden-raisins_2829-9427.jpg?semt=ais_hybrid&w=740&q=80"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Pistachios (500g)",
+    "price": 450,
+    "originalPrice": 563,
+    "category": "Dry Fruits",
+    "description": "Premium pistachios packed with flavor.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Pistachio_vera.jpg/1200px-Pistachio_vera.jpg"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Eggs (12 pcs)",
+    "price": 70,
+    "originalPrice": 70,
+    "category": "Poultry",
+    "description": "Fresh farm eggs rich in protein.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.licious.in/blog/wp-content/uploads/2022/01/eggs-1.jpg"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Chicken Breast (1kg)",
+    "price": 260,
+    "originalPrice": 325,
+    "category": "Poultry",
+    "description": "Fresh boneless chicken breast for protein-rich meals.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.greenchickchop.in/cdn/shop/files/ChickenBreastBoneless.webp?v=1682572347"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Chicken Curry Cut (1kg)",
+    "price": 200,
+    "originalPrice": 200,
+    "category": "Poultry",
+    "description": "Fresh chicken cut for traditional curries.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-wC2MEXMNMFTNz4xmQp-5xCGWNmdLZZFHPQ&s"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Fresh Mutton (1kg)",
+    "price": 700,
+    "originalPrice": 875,
+    "category": "Meat",
+    "description": "Premium cut mutton perfect for rich curries.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.nuste.in/cdn/shop/files/mutton3.png?v=1711454057"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Fish Fillet (1kg)",
+    "price": 400,
+    "originalPrice": 400,
+    "category": "Meat",
+    "description": "Fresh fish fillet, cleaned and ready to cook.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.licious.in/blog/wp-content/uploads/2020/12/Fried-Fish-Fillet-1-750x750.jpg"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Prawns (1kg)",
+    "price": 600,
+    "originalPrice": 750,
+    "category": "Meat",
+    "description": "Fresh prawns ideal for biryani and curries.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://bombayfreshfish.com/wp-content/uploads/2022/09/Pink-prawns1-LR.jpg"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Ice Cream (1L)",
+    "price": 180,
+    "originalPrice": 225,
+    "category": "Frozen",
+    "description": "Delicious family pack vanilla ice cream.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/A1YhY2Pov3L._AC_UF350,350_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Frozen Peas (1kg)",
+    "price": 110,
+    "originalPrice": 110,
+    "category": "Frozen",
+    "description": "Garden fresh peas, frozen to preserve nutrients.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfsNkvQBtkZvPFStJsjOGyvuMRFzF4z_nCrg&s"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "French Fries (1kg)",
+    "price": 140,
+    "originalPrice": 175,
+    "category": "Frozen",
+    "description": "Crispy frozen fries ready for deep frying.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://5.imimg.com/data5/ANDROID/Default/2021/6/UK/RA/PM/57299043/product-jpeg.jpg"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Vegetable Cutlet (10 pcs)",
+    "price": 90,
+    "originalPrice": 90,
+    "category": "Frozen",
+    "description": "Crispy cutlets packed with veggies.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://godrejyummiez.in/images/products/details/Veg/Veg_Cutlets_Detail.png"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Paneer (500g)",
+    "price": 120,
+    "originalPrice": 150,
+    "category": "Dairy",
+    "description": "Soft and fresh paneer made from pure milk.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/40003150_5-milky-mist-paneer-premium-fresh.jpg"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Cheddar Cheese (200g)",
+    "price": 160,
+    "originalPrice": 160,
+    "category": "Dairy",
+    "description": "Cheddar cheese slices perfect for sandwiches.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/100448928_7-milky-mist-cheese-cheddar.jpg"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Processed Cheese (200g)",
+    "price": 120,
+    "originalPrice": 150,
+    "category": "Dairy",
+    "description": "Smooth processed cheese for pizza and pasta.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://dlecta.com/cdn/shop/files/Front_3189189a-946a-4aa4-9904-f38aa7f81198.jpg?v=1741767688&width=900"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Chocolate Bar (100g)",
+    "price": 50,
+    "originalPrice": 63,
+    "category": "Bakery",
+    "description": "Delicious chocolate bar for sweet cravings.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://gallowayfudge.com/image/cache/catalog/Bars/100g%20Bars/MilkChocolateBar-600x600.png"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Brown Eggs (12 pcs)",
+    "price": 75,
+    "originalPrice": 75,
+    "category": "Poultry",
+    "description": "Farm-fresh brown eggs rich in protein.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Honey (500g)",
+    "price": 160,
+    "originalPrice": 200,
+    "category": "Groceries",
+    "description": "Pure organic honey with natural sweetness.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://organicindia.com/cdn/shop/files/mood-2.png?v=1696312250"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Jaggery (1kg)",
+    "price": 70,
+    "originalPrice": 70,
+    "category": "Groceries",
+    "description": "Natural jaggery perfect for healthy cooking.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://kiranamarket.com/wp-content/uploads/2020/05/518ruyupnws._sl1000_.jpg"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Rusk (200g)",
+    "price": 30,
+    "originalPrice": 38,
+    "category": "Bakery",
+    "description": "Crispy milk rusk for tea-time snacks.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6TMoSFDWc3lP_2ybC-3YTpAUqO8nuKXY8hA&s"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Brown Sugar (500g)",
+    "price": 45,
+    "originalPrice": 45,
+    "category": "Groceries",
+    "description": "Healthy brown sugar with rich flavor.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU2SEXsiiDdz2phAsIZHegbeQwRKOeLMoW1w&s"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Oats (1kg)",
+    "price": 140,
+    "originalPrice": 175,
+    "category": "Groceries",
+    "description": "Whole oats ideal for a healthy breakfast.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/71EKy3OOq2L._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Corn Oil (1L)",
+    "price": 180,
+    "originalPrice": 225,
+    "category": "Groceries",
+    "description": "Healthy cooking oil made from pure corn.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://rukminim2.flixcart.com/image/480/640/xif0q/edible-oil/z/u/r/1-corn-oil-dewaxed-100-pure-for-healthy-cooking-plastic-bottle-1-original-imaghz7kdzhueygd.jpeg?q=90"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Sunflower Oil (1L)",
+    "price": 160,
+    "originalPrice": 160,
+    "category": "Groceries",
+    "description": "Refined sunflower oil for daily cooking.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/271035_4-freedom-refined-oil-sunflower.jpg"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Olive Oil (500ml)",
+    "price": 260,
+    "originalPrice": 325,
+    "category": "Groceries",
+    "description": "Extra virgin olive oil for salads and cooking.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.tatasimplybetter.com/cdn/shop/files/DSC09606_2048x.jpg?v=1734608321"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Pickle (500g)",
+    "price": 95,
+    "originalPrice": 95,
+    "category": "Groceries",
+    "description": "Traditional homemade-style pickle.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://testofoods.com/cdn/shop/files/DSC_5589.jpg?v=1740050471&width=1200"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Papad (200g)",
+    "price": 40,
+    "originalPrice": 50,
+    "category": "Groceries",
+    "description": "Crispy papads perfect with meals.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw1wfbyxcpqF6HFpz46Z6S2m8JKdKgWzh4tA&s"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Tea Powder (500g)",
+    "price": 210,
+    "originalPrice": 210,
+    "category": "Groceries",
+    "description": "Strong tea powder with rich aroma.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/51+iVkS0ZVL.jpg"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Coffee Powder (500g)",
+    "price": 280,
+    "originalPrice": 350,
+    "category": "Groceries",
+    "description": "Premium coffee powder for strong flavor.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/71SUWNvYcuL.jpg"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Rava (1kg)",
+    "price": 55,
+    "originalPrice": 55,
+    "category": "Groceries",
+    "description": "Fine quality rava for desserts and breakfast.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/40141931_2-double-horse-roasted-rava.jpg"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Wheat Flour (5kg)",
+    "price": 180,
+    "originalPrice": 225,
+    "category": "Groceries",
+    "description": "Pure wheat flour good for soft rotis.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/126903_12-aashirvaad-atta-whole-wheat.jpg"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Poha (1kg)",
+    "price": 50,
+    "originalPrice": 50,
+    "category": "Groceries",
+    "description": "Thin & fresh poha ideal for snacks.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.jiomart.com/images/product/original/493694940/bawarchi-traditional-taste-poha-1-kg-product-images-o493694940-p606771914-0-202312181122.jpg?im=Resize=(1000,1000)"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Idli Rice (5kg)",
+    "price": 260,
+    "originalPrice": 260,
+    "category": "Groceries",
+    "description": "High quality idli rice for soft idlis and dosas.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/9db07bc273a3566bd4e4465b39e96d15"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Soya Chunks (500g)",
+    "price": 70,
+    "originalPrice": 88,
+    "category": "Groceries",
+    "description": "High protein soya chunks for healthy meals.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://hindusthansupermart.com/cdn/shop/files/Udhaiyam-Soya-Chunks_600x_29e7a219-d629-44dc-818b-26aa9bd182c8.webp?v=1745614902"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Vermicelli (500g)",
+    "price": 40,
+    "originalPrice": 40,
+    "category": "Groceries",
+    "description": "Soft vermicelli ideal for sweet and savory dishes.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://5.imimg.com/data5/WR/CY/MY-17396827/bam-bino-vermicelli-500g.png"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Ghee (500ml)",
+    "price": 260,
+    "originalPrice": 325,
+    "category": "Dairy",
+    "description": "Pure cow ghee rich in aroma and taste.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/252429_8-grb-ghee.jpg"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Chewing Gum (Pack of 6)",
+    "price": 35,
+    "originalPrice": 44,
+    "category": "Snacks",
+    "description": "Refreshing mint chewing gum for fresh breath.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/61zhxC3kuHL._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Potato Chips (150g)",
+    "price": 45,
+    "originalPrice": 45,
+    "category": "Snacks",
+    "description": "Crispy salted potato chips for snacking.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://tiimg.tistatic.com/fp/1/007/846/healthy-crispy-rich-in-proteins-hygienically-packed-lays-potato-chips-046.jpg"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Nacho Chips (200g)",
+    "price": 70,
+    "originalPrice": 88,
+    "category": "Snacks",
+    "description": "Crispy nacho chips with cheesy flavor.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/61q4u4oeXDL.jpg"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Popcorn (250g)",
+    "price": 55,
+    "originalPrice": 55,
+    "category": "Snacks",
+    "description": "Ready-to-pop popcorn kernels for movie nights.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/71iugstDVdL._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Dry Coconut (1pc)",
+    "price": 35,
+    "originalPrice": 44,
+    "category": "Groceries",
+    "description": "Dry coconut perfect for curries and sweets.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://farmfreshbangalore.com/cdn/shop/files/download_17.jpg?v=1692598072&width=1445"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Coconut Oil (1L)",
+    "price": 180,
+    "originalPrice": 180,
+    "category": "Groceries",
+    "description": "Cold-pressed coconut oil for cooking and hair.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/71UAbfo2kjL.jpg"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Baking Soda (100g)",
+    "price": 25,
+    "originalPrice": 31,
+    "category": "Groceries",
+    "description": "Food grade baking soda for baking and cleaning.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/51t2YlBJwgL.jpg"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Baking Powder (100g)",
+    "price": 30,
+    "originalPrice": 30,
+    "category": "Groceries",
+    "description": "Baking powder for cakes and fluffy pastries.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/51OQwkHyEML.jpg"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Bread Crumbs (200g)",
+    "price": 35,
+    "originalPrice": 44,
+    "category": "Bakery",
+    "description": "Crispy bread crumbs ideal for frying.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://rukminim2.flixcart.com/image/480/640/ky65wnk0/ready-mix/x/3/v/200-bread-crumbs-200g-pacl-of-2-2-baking-mix-kitty-original-imagagkvzt3qzzxa.jpeg?q=20"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Pizza Base (4 pcs)",
+    "price": 50,
+    "originalPrice": 50,
+    "category": "Bakery",
+    "description": "Ready-made soft pizza base for homemade pizza.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/81p4isfpR8L._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Wheat Pasta (500g)",
+    "price": 75,
+    "originalPrice": 94,
+    "category": "Groceries",
+    "description": "Healthy wheat pasta for delicious recipes.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/81-D6Ww1XcL.jpg"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "White Pasta (500g)",
+    "price": 60,
+    "originalPrice": 60,
+    "category": "Groceries",
+    "description": "Classic pasta for creamy and cheesy dishes.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://5.imimg.com/data5/SELLER/Default/2024/1/380606591/MO/GI/OZ/17031397/maggi-white-pasta-sauce-mix-500g-500x500.png"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Tomato Sauce (1kg)",
+    "price": 95,
+    "originalPrice": 119,
+    "category": "Groceries",
+    "description": "Rich and tangy tomato sauce for snacks.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7L5LZgrPFhq8fiEZESkLKic55RUUnl4-Qiw&s"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Pasta Sauce (500g)",
+    "price": 130,
+    "originalPrice": 130,
+    "category": "Groceries",
+    "description": "Creamy pasta sauce with Italian herbs.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSLYfGLVEmx2vyUJCIVgf3bGtzc9h_HrQqtg&s"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Jam (500g)",
+    "price": 90,
+    "originalPrice": 113,
+    "category": "Groceries",
+    "description": "Delicious fruit jam for bread and roti.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/71ZQXeUfGxL.jpg"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Corn Flour (500g)",
+    "price": 45,
+    "originalPrice": 45,
+    "category": "Groceries",
+    "description": "Fine corn flour used for thickening and frying.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.jiomart.com/images/product/original/490007748/brown-polson-corn-flour-500-g-product-images-o490007748-p490007748-0-202203171046.jpg?im=Resize=(1000,1000)"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Cocoa Powder (200g)",
+    "price": 110,
+    "originalPrice": 138,
+    "category": "Bakery",
+    "description": "Rich cocoa powder for cakes and hot chocolate.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/716K6aKT3GL._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Baking Chocolate (200g)",
+    "price": 150,
+    "originalPrice": 150,
+    "category": "Bakery",
+    "description": "Premium baking chocolate for desserts.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/40102502_7-happychef-dark-baking-bar.jpg"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Cream Biscuits (400g)",
+    "price": 65,
+    "originalPrice": 81,
+    "category": "Bakery",
+    "description": "Crunchy cream biscuits for snacks.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.jamoona.com/cdn/shop/files/Munchee-400g-Schokoladencreme--Kekse-9038464.png?v=1753235787"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Peanut Chikki (200g)",
+    "price": 50,
+    "originalPrice": 50,
+    "category": "Snacks",
+    "description": "Traditional peanut chikki made with jaggery.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.jiomart.com/images/product/original/490009487/charliee-peanut-chikki-200-g-product-images-o490009487-p490009487-0-202408071740.jpg?im=Resize=(1000,1000)"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Masala Papad (200g)",
+    "price": 45,
+    "originalPrice": 56,
+    "category": "Snacks",
+    "description": "Spicy and crispy masala papad perfect for evening snacks.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/712SIxsDEiL._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Ketchup Sachets (Pack of 20)",
+    "price": 40,
+    "originalPrice": 40,
+    "category": "Groceries",
+    "description": "Tomato ketchup sachets for easy serving.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/81cLEnmxcyL._AC_UF350,350_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Mayonnaise (250g)",
+    "price": 85,
+    "originalPrice": 106,
+    "category": "Groceries",
+    "description": "Creamy mayonnaise for burgers and sandwiches.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/279022_13-dr-oetker-funfoods-veg-mayonnaise-original.jpg"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Salad Dressing (250ml)",
+    "price": 120,
+    "originalPrice": 120,
+    "category": "Groceries",
+    "description": "Tasty salad dressing made with olive oil and herbs.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/61NKeyNpjXL.jpg"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Chocolate Syrup (500ml)",
+    "price": 130,
+    "originalPrice": 163,
+    "category": "Groceries",
+    "description": "Rich chocolate syrup ideal for ice creams and desserts.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/81YHA1VMcyL.jpg"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Maple Syrup (250ml)",
+    "price": 260,
+    "originalPrice": 260,
+    "category": "Groceries",
+    "description": "Authentic maple syrup for pancakes and waffles.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/71qNQ99zDvL._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Milk Powder (500g)",
+    "price": 215,
+    "originalPrice": 269,
+    "category": "Dairy",
+    "description": "Instant milk powder for tea, coffee, and desserts.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://5.imimg.com/data5/SELLER/Default/2021/2/IX/BZ/CP/79732592/nestle-dairy-whitener-milk-powder-2-.jpg"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Flavored Milk (200ml)",
+    "price": 25,
+    "originalPrice": 25,
+    "category": "Dairy",
+    "description": "Delicious flavored milk suitable for kids and adults.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.sudha.coop/wp-content/uploads/2020/11/Bottle-FLAVOURED-MILK-200-ML-KESAR-1.png"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Greek Yogurt (100g)",
+    "price": 40,
+    "originalPrice": 50,
+    "category": "Dairy",
+    "description": "Thick Greek yogurt rich in protein.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/xl/40281258_2-milky-mist-greek-yogurt-natural-high-protein-no-added-sugar.jpg"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Fresh Cream (200ml)",
+    "price": 70,
+    "originalPrice": 70,
+    "category": "Dairy",
+    "description": "Rich fresh cream ideal for desserts and gravy dishes.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/713SesS87nL.jpg"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Energy Drink (250ml)",
+    "price": 50,
+    "originalPrice": 63,
+    "category": "Beverages",
+    "description": "Refreshing energy drink to recharge instantly.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/40141855_3-hell-energy-drink-classic.jpg"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Lemon Juice (750ml)",
+    "price": 65,
+    "originalPrice": 65,
+    "category": "Beverages",
+    "description": "Natural lemon juice concentrate for refreshing drinks.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1s--0sGbsnxLvkD8k0io4XdQrK2nPC9KDTw&s"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Sports Drink (500ml)",
+    "price": 55,
+    "originalPrice": 69,
+    "category": "Beverages",
+    "description": "Hydrating sports drink for instant energy.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.jiomart.com/images/product/original/490001091/gatorade-zero-sugar-lemon-sports-drink-500-ml-product-images-o490001091-p490001091-0-202505021833.jpg?im=Resize=(420,420)"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Coconut Water (1L)",
+    "price": 90,
+    "originalPrice": 90,
+    "category": "Beverages",
+    "description": "Pure coconut water for natural hydration.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/40213832_10-storia-100-tender-coconut-water-no-added-sugar.jpg"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Fruit Juice (1L)",
+    "price": 110,
+    "originalPrice": 138,
+    "category": "Beverages",
+    "description": "Fresh fruit juice made from real fruit pulp.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/xl/229910_8-real-fruit-power-juice-orange.jpg"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Soft Drink (2L)",
+    "price": 90,
+    "originalPrice": 90,
+    "category": "Beverages",
+    "description": "Carbonated soft drink perfect for parties.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.jiomart.com/images/product/original/493696011/campa-cola-flavoured-drink-2-l-product-images-o493696011-p599656767-0-202303211559.jpg?im=Resize=(1000,1000)"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Protein Shake (250ml)",
+    "price": 80,
+    "originalPrice": 100,
+    "category": "Beverages",
+    "description": "Protein-rich shake ideal for fitness lovers.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/CIW/2025/10/14/aff4c2e8-3b9d-4439-87a9-c7ed262bfef3_749231_1.png"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Dates (500g)",
+    "price": 220,
+    "originalPrice": 275,
+    "category": "Dry Fruits",
+    "description": "Premium Arabian dates, naturally sweet and nutritious.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/61v8WrtR4iL.jpg"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Dry Figs (500g)",
+    "price": 350,
+    "originalPrice": 350,
+    "category": "Dry Fruits",
+    "description": "Dried figs rich in iron and fiber.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://fairfieldcheese.com/cdn/shop/products/Untitleddesign_11.png?v=1630964430&width=600"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Walnuts (500g)",
+    "price": 380,
+    "originalPrice": 475,
+    "category": "Dry Fruits",
+    "description": "Premium walnuts full of omega-3 and antioxidants.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/71WhONS-nOL.jpg"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Groundnut Oil (1L)",
+    "price": 160,
+    "originalPrice": 200,
+    "category": "Groceries",
+    "description": "Pure filtered groundnut oil for everyday cooking.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.tatanutrikorner.com/cdn/shop/files/B09WDCPQTZ.MAIN-removebg-preview.png?v=1748858210"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Mustard Oil (1L)",
+    "price": 150,
+    "originalPrice": 150,
+    "category": "Groceries",
+    "description": "Cold pressed mustard oil for traditional flavor.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/xl/276756_11-fortune-fortune-premium-kachi-ghani-pure-mustard-oil.jpg"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Rice Bran Oil (1L)",
+    "price": 135,
+    "originalPrice": 169,
+    "category": "Groceries",
+    "description": "Healthy rice bran oil with balanced nutrients.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/71WBHionksL.jpg"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Chilli Powder (500g)",
+    "price": 85,
+    "originalPrice": 85,
+    "category": "Groceries",
+    "description": "Spicy red chilli powder for flavorful cooking.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/91AayPPf20L.jpg"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Turmeric Powder (500g)",
+    "price": 70,
+    "originalPrice": 88,
+    "category": "Groceries",
+    "description": "Pure turmeric powder with natural color.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/61zO-8V6qPL.jpg"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Coriander Powder (500g)",
+    "price": 65,
+    "originalPrice": 65,
+    "category": "Groceries",
+    "description": "Freshly ground coriander powder for aroma.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/81zNkbL9IGL.jpg"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Garam Masala (200g)",
+    "price": 90,
+    "originalPrice": 113,
+    "category": "Groceries",
+    "description": "Traditional garam masala blend for Indian dishes.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/71sPgGyrmCL._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Chicken Masala (200g)",
+    "price": 80,
+    "originalPrice": 80,
+    "category": "Groceries",
+    "description": "Spicy chicken masala for perfect curries.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/40214400_1-aachi-chicken-masala.jpg"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Maggi Masala (12 Pack)",
+    "price": 140,
+    "originalPrice": 175,
+    "category": "Groceries",
+    "description": "Masala noodles for quick snack time.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/81jPpvYagqL._AC_UF1000,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Corn Chips (200g)",
+    "price": 65,
+    "originalPrice": 65,
+    "category": "Snacks",
+    "description": "Crunchy corn chips lightly salted.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://rukminim2.flixcart.com/image/480/640/kh9gbrk0-0/snack-savourie/g/a/9/400-makai-corn-chips-200-g-pack-of-2-namkeen-snacks-for-foodie-original-imafxbdsbzyuf2rv.jpeg?q=90"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Cheese Balls (200g)",
+    "price": 75,
+    "originalPrice": 94,
+    "category": "Snacks",
+    "description": "Cheesy crunchy balls for snack lovers.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://media.avarya.in/product/content/26237-cheese-ball-cheesy-balls-01.webp"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Masala Peanuts (400g)",
+    "price": 90,
+    "originalPrice": 90,
+    "category": "Snacks",
+    "description": "Crispy masala peanuts for spicy snacking.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/71PdgCYh4IL._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Salted Nachos (250g)",
+    "price": 85,
+    "originalPrice": 106,
+    "category": "Snacks",
+    "description": "Light salted nachos perfect with salsa.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.rokitos.com/cdn/shop/products/RONC06-1_grande.jpg?v=1613716845"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "Cookies (500g)",
+    "price": 60,
+    "originalPrice": 60,
+    "category": "Bakery",
+    "description": "Soft and crunchy assorted cookies.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://unibicestore.com/cdn/shop/files/81uc_tL3BNL._SL1500.jpg?v=1709278413"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Banana Chips (500g)",
+    "price": 110,
+    "originalPrice": 138,
+    "category": "Snacks",
+    "description": "Fresh fried banana chips with natural sweetness.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.jiomart.com/images/product/original/491696767/tierra-kerala-banana-chips-500-g-product-images-o491696767-p590124582-1-202203170525.jpg?im=Resize=(1000,1000)"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Masala Khakhra (200g)",
+    "price": 45,
+    "originalPrice": 56,
+    "category": "Snacks",
+    "description": "Crispy Gujarati masala khakhra.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://dookan.com/cdn/shop/files/1ATzbvl9NZYnEraqSXj5UDwAG0pyAs38g_2c917311-826d-43ab-8826-fdf08c432a7d.png?v=1755864206"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Salted Biscuits (300g)",
+    "price": 40,
+    "originalPrice": 40,
+    "category": "Bakery",
+    "description": "Light and crisp salted biscuits.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.delightfoods.com/cdn/shop/files/61qfxjXXmqS._SL1500.jpg?v=1714812815&width=1500"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Dry Fruit Cookies (300g)",
+    "price": 90,
+    "originalPrice": 113,
+    "category": "Bakery",
+    "description": "Crunchy cookies loaded with dry fruits.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/xl/40120122_4-tasties-cookies-dry-fruit.jpg"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Vanilla Cake (1kg)",
+    "price": 350,
+    "originalPrice": 350,
+    "category": "Bakery",
+    "description": "Soft vanilla cake with creamy frosting.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://swastikflower.com/wp-content/uploads/2024/05/Vanilla-Cake-Heart-Shaped.jpg"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Chocolate Muffins (Pack of 6)",
+    "price": 120,
+    "originalPrice": 150,
+    "category": "Bakery",
+    "description": "Moist chocolate muffins baked fresh.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://5.imimg.com/data5/UM/RL/MY-26547555/chocolate-muffins-veg-6pcs.png"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Strawberry Ice Cream (500ml)",
+    "price": 120,
+    "originalPrice": 150,
+    "category": "Frozen",
+    "description": "Creamy strawberry flavored ice cream.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/40313859_3-kwality-walls-slow-churn-strawberry-ice-cream.jpg"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Chocolate Ice Cream (500ml)",
+    "price": 130,
+    "originalPrice": 130,
+    "category": "Frozen",
+    "description": "Delicious chocolate ice cream with rich cocoa.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://cgs-cdn.sgp1.digitaloceanspaces.com/dairy-day/wp-content/uploads/2023/11/09113315/8906010915018-chocolatey-pack-500-2-500x304.png"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Vanilla Ice Cream (500ml)",
+    "price": 100,
+    "originalPrice": 125,
+    "category": "Frozen",
+    "description": "Classic vanilla ice cream for desserts.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://www.bbassets.com/media/uploads/p/l/40344418_1-amul-vanilla-royale-ice-cream.jpg"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Frozen Chicken Nuggets (500g)",
+    "price": 160,
+    "originalPrice": 200,
+    "category": "Frozen",
+    "description": "Ready to fry frozen chicken nuggets.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/71-n8ynRAvL.jpg"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Frozen Fish Fingers (500g)",
+    "price": 180,
+    "originalPrice": 180,
+    "category": "Frozen",
+    "description": "Crispy fish fingers ready to fry.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://store.gadre.co.in/cdn/shop/files/tilapia-fish-fingers-500g-fop_1500x.png?v=1717663802"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Butter Cookies (500g)",
+    "price": 110,
+    "originalPrice": 138,
+    "category": "Bakery",
+    "description": "Crunchy butter cookies with rich taste.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://images-cdn.ubuy.co.in/6625176bcd3d6f4cb74526ed-queen-s-danish-butter-cookies.jpg"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Whole Wheat Cookies (400g)",
+    "price": 80,
+    "originalPrice": 80,
+    "category": "Bakery",
+    "description": "Healthy whole wheat cookies lightly sweetened.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://www.bigbasket.com/media/uploads/p/s/40286606_1-ruchi-butter-cookies-with-whole-wheat-baked.jpg"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Cup Noodles (Pack of 3)",
+    "price": 65,
+    "originalPrice": 81,
+    "category": "Groceries",
+    "description": "Instant cup noodles for quick meals.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=1080/da/cms-assets/cms/product/0a2a0725-ec2f-4b54-8e03-9a8e84ce6d0a.png"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Muesli (750g)",
+    "price": 260,
+    "originalPrice": 260,
+    "category": "Groceries",
+    "description": "Healthy muesli mix for high-fiber breakfast.",
+    "stock": 100,
+    "badge": "",
+    "discount": 0,
+    "images": [
+      "https://m.media-amazon.com/images/I/71BsckBgy3L._AC_UF894,1000_QL80_.jpg"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Cornflakes Honey (750g)",
+    "price": 210,
+    "originalPrice": 263,
+    "category": "Groceries",
+    "description": "Honey-coated crunchy cornflakes.",
+    "stock": 100,
+    "badge": "Sale",
+    "discount": 20,
+    "images": [
+      "https://m.media-amazon.com/images/I/710LkEWecHL._AC_UF1000,1000_QL80_.jpg"
+    ]
+  }
+]

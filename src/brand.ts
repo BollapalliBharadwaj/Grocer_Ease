@@ -1,0 +1,1 @@
+export const BRAND = { name: 'DailyGrocer', tagline: 'Daily-fresh groceries, delivered fast', year: 2025 }

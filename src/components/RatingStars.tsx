@@ -1,0 +1,1 @@
+export default function RatingStars({rating}:{rating:number}){const r=Math.max(0,Math.min(5,rating||0));const f=Math.floor(r);return <div className='text-yellow-500' aria-label={`Rating ${r} out of 5`}>{'★'.repeat(f)}{'☆'.repeat(5-f)}</div>}

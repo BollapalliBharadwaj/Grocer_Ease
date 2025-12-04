@@ -1,0 +1,61 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-primary { @apply inline-flex items-center justify-center px-4 py-2 rounded-xl bg-leaf text-white hover:opacity-90 transition; }
+  .btn-soft { @apply inline-flex items-center justify-center px-4 py-2 rounded-xl border hover:bg-black/5 dark:hover:bg-white/10 transition; }
+  .card { @apply rounded-2xl border bg-white/70 dark:bg-neutral-900; }
+}
+
+
+/* backlight */
+.card {
+  @apply relative overflow-hidden;
+  border-color: rgb(0 0 0 / 0.06);
+}
+.dark .card {
+  border-color: rgb(255 255 255 / 0.10);
+}
+
+.card {
+  position: relative;
+  z-index: 2;
+}
+.card::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  opacity:0;
+  transition:opacity .25s ease;
+  background: radial-gradient(300px circle at var(--mx,50%) var(--my,50%), rgba(0,0,0,.12), transparent 40%);
+}
+.dark .card::after{
+  background: radial-gradient(300px circle at var(--mx,50%) var(--my,50%), rgba(255,255,255,.12), transparent 40%);
+}
+.card:hover::after{ opacity:1; }
+
+.dark 
+.card {
+  position: relative;
+  z-index: 2;
+}
+.card::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  opacity:0;
+  transition:opacity .25s ease;
+  background: radial-gradient(300px circle at var(--mx,50%) var(--my,50%), rgba(0,0,0,.12), transparent 40%);
+}
+.dark .card::after{
+  background: radial-gradient(300px circle at var(--mx,50%) var(--my,50%), rgba(255,255,255,.12), transparent 40%);
+}
+.card:hover::after{ opacity:1; }
+
+.card:hover::after{ opacity:1; }

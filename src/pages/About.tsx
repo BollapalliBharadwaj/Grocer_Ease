@@ -1,0 +1,1 @@
+export default function About(){return (<div className='prose dark:prose-invert max-w-2xl px-6 md:px-12'><h1>About DailyGrocer</h1><p><strong>DailyGrocer</strong> is a neighborhood-first grocery brand bringing farm-fresh produce, dairy and essentials to your door.</p></div>)}
